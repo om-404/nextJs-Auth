@@ -4,8 +4,10 @@ export default function UserProfile({params}: any) {
             <h1>Profile</h1>
             <hr />
             <p className="text-4xl">This is a profile page 
-                <span className="p-2 rounded bg-blue-500">{params.id}</span>
             </p>
+            <hr />
+            <hr />
+            <span className="p-2 rounded bg-blue-500">{params.id}</span>
         </div>
     )
 }
